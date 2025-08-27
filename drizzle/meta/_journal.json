@@ -8,6 +8,13 @@
       "when": 1756238207060,
       "tag": "0000_bright_betty_ross",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1756270355278,
+      "tag": "0001_eager_zaladane",
+      "breakpoints": true
     }
   ]
 }

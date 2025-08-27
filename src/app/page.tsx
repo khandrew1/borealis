@@ -15,7 +15,7 @@ const Home = () => {
 	const handleSignIn = async () => {
 		await signIn.social({
 			provider: "google",
-			callbackURL: "/admin",
+			callbackURL: "/apply",
 		});
 	};
 
@@ -28,8 +28,8 @@ const Home = () => {
 				<CardContent className="text-center">
 					<Button onClick={handleSignIn}>Sign in with Google</Button>
 				</CardContent>
-				<CardFooter>
-					<CardDescription>Redirects to Admin Dashboard</CardDescription>
+				<CardFooter className="flex-col">
+					<CardDescription>Redirects to Application</CardDescription>
 				</CardFooter>
 			</Card>
 		</div>
