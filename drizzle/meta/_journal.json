@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1756238207060,
+      "tag": "0000_bright_betty_ross",
+      "breakpoints": true
+    }
+  ]
+}

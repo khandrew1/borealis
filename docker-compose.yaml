@@ -1,0 +1,21 @@
+version: "3.8"
+
+name: borealis
+
+services:
+  db:
+    image: postgres:latest
+    container_name: borealis-db
+    restart: unless-stopped
+    ports:
+      - "5454:5432"
+    environment:
+      POSTGRES_DB: borealis
+      POSTGRES_USER: user
+      POSTGRES_PASSWORD: password
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./db/init:/docker-entrypoint-initdb.d
+volumes:
+  postgres_data:
+    driver: local
