@@ -1,20 +1,19 @@
 "use server";
 
 import {
-	ServerValidateError,
 	createServerValidate,
+	ServerValidateError,
 } from "@tanstack/react-form/nextjs";
-import { formOpts } from "../form";
 
 const serverValidate = createServerValidate({
-	...formOpts,
-	onServerValidate: (/* { value } */) => {
-		// Sever validation logic
+	onServerValidate: ({ value }) => {
+		console.log(JSON.stringify(value, null, 2));
 	},
 });
 
 const submitAction = async (prev: unknown, formData: FormData) => {
 	try {
+		console.log("formData", formData);
 		const validatedData = await serverValidate(formData);
 		console.log("validatedData", validatedData);
 		// Use ORM to update database with application
